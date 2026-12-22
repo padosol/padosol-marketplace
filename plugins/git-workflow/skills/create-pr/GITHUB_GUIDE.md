@@ -1,6 +1,6 @@
-# pr · GITHUB_GUIDE
+# create-pr · GITHUB_GUIDE
 
-`GF_HOST=github` 일 때 pr SKILL.md 가 따르는 호스트별 명령. 모든 명령은 인증된 `gh` CLI 기준. SKILL 본문의 `<가이드: 섹션명>` 은 아래 동명 섹션을 가리킨다. 본문의 "PR" 은 GitHub 에선 그대로 PR.
+`GF_HOST=github` 일 때 create-pr SKILL.md 가 따르는 호스트별 명령. 모든 명령은 인증된 `gh` CLI 기준. SKILL 본문의 `<가이드: 섹션명>` 은 아래 동명 섹션을 가리킨다. 본문의 "PR" 은 GitHub 에선 그대로 PR.
 
 ## PR 템플릿 위치
 
@@ -27,7 +27,7 @@ ls "$ROOT"/.github/PULL_REQUEST_TEMPLATE/*.md 2>/dev/null
 
 ## 내장 템플릿 조정
 
-프로젝트 템플릿이 없어 `template.md` 를 쓸 때는 **조정 없이 모든 섹션을 그대로** 쓴다 (관련 이슈 / 요약 / 변경 내용 / 머지 전에 필요한 것).
+프로젝트 템플릿이 없어 `template.md` 를 쓸 때는 **조정 없이 모든 섹션을 그대로** 쓴다 (관련 이슈 / 작업 요약 / 변경 사항 / 머지 전에 필요한 것).
 
 - `## 머지 전에 필요한 것` 은 **수동 조치가 실제로 있을 때만** 남긴다(시크릿 등록, 인프라 명령, 다른 PR 과의 머지 순서). 코드 머지로 끝나면 섹션째 삭제한다.
 

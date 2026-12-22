@@ -192,4 +192,4 @@ MR !123 (feature/foo → develop) 머지 확인 완료 (mergedAt: 2026-06-01)
 ## See Also
 
 - `GITHUB_GUIDE.md` / `GITLAB_GUIDE.md` — 플랫폼별 호스트 명령 (이 스킬 디렉토리)
-- `git-workflow:pr` — PR/MR 을 만드는 앞 단계 스킬
+- `git-workflow:create-pr` — PR/MR 을 만드는 앞 단계 스킬
